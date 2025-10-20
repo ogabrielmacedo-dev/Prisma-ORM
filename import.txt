@@ -1,0 +1,20 @@
+// Facilita o tratamento de exceções
+npm install express-async-errors@3.1.1 
+
+// Install do prisma
+npm i prisma@5.9.1
+
+// Iniciar o prisma no projeto.
+npx prisma init --datasource-provider postgresql 
+
+// Cria a migration
+npx prisma migrate dev
+
+// Prisma Studio
+npx prisma studio
+
+// Ao alterar algo no schema.prisma
+npx prisma generate
+
+// Roda a seed
+npx prisma db seed
